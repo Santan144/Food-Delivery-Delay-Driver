@@ -41,4 +41,4 @@ Delivery delays are not evenly distributed—they spike when **long-distance ord
 ## Project Contents
 
 * `presentation/` — Executive slide deck covering the business task, factor investigation, compounding spike, data quality caveat, and recommendations.
-* `analysis/` — Supporting scripts, reconciliation checks, and aggregated summary tables.
+* `analysis/delay_drivers_analysis.sql` — Consolidated query script using a `base_orders` CTE with purpose comments and BigQuery execution notes.
